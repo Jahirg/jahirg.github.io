@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CSS (iconos) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Fuente Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/stylesheet.css">
+    <link rel="icon" type="image/png" href="./img/tienda.png">
+</head>
+<body>
+    <header class="bg-light border-bottom">
+        <nav class="container navbar navbar-expand-lg navbar-light">
+            <a class="navbar-brand fw-bold" href="./index.html">JJK STORE</a>
+            <!-- Botón de hamburguesa corregido -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Menú colapsable -->
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../pages/productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../pages/contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../pages/carrito.html">
+                        Carrito <i class="bi bi-cart"></i> (<span id="cart-count">0</span>)
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1 class="h3 mb-4 text-center">Todos los productos</h1>
+        <!--Productos destacados-->
+        <div class="row">
+
+            <!--Productos #1-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/pinza.jpg" alt="P1">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 1</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="1" data-name="Pro1" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product1Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+
+            <!--Productos #2-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/crimper.jpg" alt="P2">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 2</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="2" data-name="Pro2" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product2Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+
+            <!--Productos #3-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/drill.jpg" alt="P3">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 3</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="3" data-name="Pro3" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product3Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+
+            <!--Productos #4-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/pulidora.jpg" alt="P4">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 4</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="4" data-name="Pro4" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product4Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+
+            <!--Productos #5-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/caja.jpg" alt="P5">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 5</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="5" data-name="Pro5" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product5Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+
+            <!--Productos #6-->
+            <div class="col-6 col-md-3 mb-4">
+                <div class="card h-100">
+                    <img class="card-img-top img-fluid" src="../img/screws.jpg" alt="P6">
+                    <div class="card-body text-center d-flex flex-column">
+                        <h4 class="card-title">Producto 6</h4>
+                        <p class="text-success fw-bold mb-1">$50.00</p>
+                        <button class="btn btn-primary mt-auto add-to-cart" data-id="6" data-name="Pro6" data-price="500">Agregar carrito</button>
+                        <button class="btn btn-link mt-2" data-bs-toggle="modal" data-bs-target="#product6Modal">Ver detalles</button>
+                        <!-- href="../pages/producto.html?id=1" -->
+                    </div>
+                </div>
+            </div>
+        
+
+        </div>
+    </main>
+
+    <!-- Modals de detalles de producto (galerías) -->
+    <!-- Modal Producto 1 -->
+    <div class="modal fade" id="product1Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Smartphone XYZ - Imágenes</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+                <div id="carouselProduct1" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="../img/pinza.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="../img/pinza1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="../img/pinza2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="../img/pinza3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="../img/pinza4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="../img/pinza5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct1" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct1" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modal Producto 2 -->
+    <div class="modal fade" id="product2Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Laptop ABC - Imágenes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+            <div id="carouselProduct2" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../img/crimper.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/crimper1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/crimper2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/crimper3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/crimper4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/crimper5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct2" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct2" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Modal Producto 3 -->
+    <div class="modal fade" id="product3Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Auriculares XYZ - Imágenes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+            <div id="carouselProduct3" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../img/drill.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/drill1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/drill2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/drill3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/drill4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/drill5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct3" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct3" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Modal Producto 4 -->
+    <div class="modal fade" id="product4Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Cámara DEF - Imágenes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+            <div id="carouselProduct4" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../img/pulidora.png" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/pulidora1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/pulidora2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/pulidora3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/pulidora4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/pulidora5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct4" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct4" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Modal Producto 5 -->
+    <div class="modal fade" id="product5Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Cámara DEF - Imágenes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+            <div id="carouselProduct5" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../img/caja.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/caja1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/caja2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/caja3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/caja4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/caja5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct5" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct5" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <!-- Modal Producto 6 -->
+    <div class="modal fade" id="product6Modal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Cámara DEF - Imágenes</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body">
+            <div id="carouselProduct6" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="../img/screws.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 1">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/screws1.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/screws2.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/screws3.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/screws4.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="../img/screws5.jpg" class="d-block w-100" alt="Smartphone XYZ imagen 3">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduct6" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProduct6" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 JJK STORE - Todos los derechos reservados</p>
+    </footer>
+
+    <!-- Scripts JavaScript -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+
+</body>
+</html>
